@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QuantumLeap :: AI Trading Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/main.css">
+</head>
+<body>
+    <div class="main-grid">
+        <header class="header">
+            <h1>QUANTUMLEAP // AI TRADING PLATFORM</h1>
+            <div class="status-bar">
+                <div class="status-item">STATUS: <span id="scan-status" class="text-cyan">INITIALIZING</span></div>
+                <div class="status-item">FYERS: <span id="fyers-status" class="text-red">DISCONNECTED</span></div>
+            </div>
+        </header>
+
+        <div class="ai-reco panel">
+            <h2>AI Recommendation</h2>
+            <div id="reco-box">
+                <div id="reco-signal" class="text-yellow">STANDBY</div>
+                <div id="reco-symbol">--</div>
+                <div id="reco-price">--.--</div>
+                <div class="trade-buttons">
+                    <button id="paper-buy-btn" disabled>PAPER BUY</button>
+                    <button id="paper-sell-btn" disabled>PAPER SELL</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio panel">
+            <h2>Paper Portfolio</h2>
+            <div class="pnl-summary">
+                <div>Net Worth: <span id="pnl-net-worth">0.00</span></div>
+                <div>Total P/L: <span id="pnl-total" class="text-yellow">0.00</span></div>
+                <div>Holdings: <span id="pnl-holdings">0.00</span></div>
+                <div>Balance: <span id="pnl-balance">0.00</span></div>
+            </div>
+            <div class="positions-table-container">
+                <table>
+                    <thead>
+                        <tr><th>Symbol</th><th>Qty</th><th>Avg. Price</th><th>Current</th><th>P/L</th></tr>
+                    </thead>
+                    <tbody id="positions-body"></tbody>
+                </table>
+            </div>
+        </div>
+        
+        <div class="log-monitor panel">
+            <h2>System Logs</h2>
+            <div id="log-container"></div>
+        </div>
+
+        <div class="trade-history panel">
+            <h2>Trade History</h2>
+            <div class="trade-table-container">
+                <table>
+                    <thead>
+                        <tr><th>Time</th><th>Symbol</th><th>Side</th><th>Qty</th><th>Price</th><th>P/L</th></tr>
+                    </thead>
+                    <tbody id="trade-history-body"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="/static/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+pip install -r requirements.txt
+python -m venv quantum_env
+.\quantum_env\Scripts\activate
+python main_app.py --mode train
+python main_app.py --mode train

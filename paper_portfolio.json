@@ -1,0 +1,31 @@
+{
+    "balance": 978002.0,
+    "positions": {
+        "NSE:APOLLOHOSP-EQ": {
+            "quantity": 1,
+            "avg_price": 7887.0
+        },
+        "NSE:MARUTI-EQ": {
+            "quantity": 1,
+            "avg_price": 14111.0
+        }
+    },
+    "trades": [
+        {
+            "timestamp": "2025-08-18T12:47:45.526115",
+            "symbol": "NSE:APOLLOHOSP-EQ",
+            "side": "BUY",
+            "quantity": 1,
+            "price": 7887.0,
+            "pnl": null
+        },
+        {
+            "timestamp": "2025-08-19T09:56:53.830121",
+            "symbol": "NSE:MARUTI-EQ",
+            "side": "BUY",
+            "quantity": 1,
+            "price": 14111.0,
+            "pnl": null
+        }
+    ]
+}
